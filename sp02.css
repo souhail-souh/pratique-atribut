@@ -1,1 +1,6 @@
-
+[href^=tel]{
+  color: green;
+}
+[href^=mailto]{
+  color: violet;
+}
