@@ -7,4 +7,6 @@
 [href^=guid]{
   color: red;
 }
-
+[href*=urgence]{
+  background-color: yellow;
+}
