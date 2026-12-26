@@ -13,6 +13,6 @@
 [title]{
   text-decoration: underline;
 }
-[data-etat]{
-  
+[data-etat*=critique]{
+  background-color: pink;
 }
