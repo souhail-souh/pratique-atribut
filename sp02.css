@@ -4,3 +4,7 @@
 [href^=mailto]{
   color: violet;
 }
+[href^=guid]{
+  color: red;
+}
+
